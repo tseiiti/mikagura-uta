@@ -69,4 +69,4 @@ end
 
 gem "dotenv", "~> 3.2"
 
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
